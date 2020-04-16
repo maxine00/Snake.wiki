@@ -1,5 +1,6 @@
+
 Welcome to the Snake wiki!
-# Team Details
+## Team Details
 | Name  | ID |
 | ------------- | ------------- |
 | Daniel Tang  | 100087993 |
@@ -7,16 +8,16 @@ Welcome to the Snake wiki!
 | Samantha Ezrana Philip  | 100087359  |
 
 
-# Game Title
-## **Snake**
+## Game Title
+**Snake**
 
-# Overview of Gameplay
+## Overview of Gameplay
 Snake is a 2D game which consists of the following entities: A snake, obstacles and an apple. The purpose of the game is to collect apples by moving the snake on the game client using the arrow keys. The player must make sure that the snake does not collide with the obstacles in the game or else the player will lose the game.
 
-# Game screens and flow
+## Game screens and flow
 
 
-# User Interface
+## User Interface
 The art of creating and developing good video games entails on the user interface design, specifically the in-game interactive elements, which include visual and auditory changes.
 
 ## Home Screen
@@ -39,7 +40,7 @@ Settings are showed through **pop-up window** with '*Confirm*' button to confirm
 ## Visual and Auditory Changes
 When a selection is made, the button will reveal a darker hue with a 'click' sound effect as an indication of a button being pressed. Background images of each level will be attached vividly to attract the attention of the players. Images and icons of each level will be assigned to convey the details of different game levels with interesting game font of various font colors and font sizes. Background music will also be added to further the understanding of the players towards each level.
 
-# Gameplay 
+## Gameplay 
 
 The player controls a dot, square, or object on a bordered plane. As it moves forward, it leaves a trail behind, resembling a moving snake. In some games, the end of the trail is in a fixed position, so the snake continually gets longer as it moves. In another common scheme, the snake has a specific length, so there is a moving tail a fixed number of units away from the head. The player loses when the snake runs into the screen border, a trail or other obstacle, or itself.
 
