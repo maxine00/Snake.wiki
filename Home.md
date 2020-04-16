@@ -47,7 +47,7 @@ The concept to this game is simple:
 
 
 
-# Assets:
+# Assets
 1. Background images
 2. In-game images and icons
 3. Sound effects
