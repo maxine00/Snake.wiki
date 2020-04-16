@@ -43,6 +43,15 @@ When a selection is made, the button will reveal a darker hue with a 'click' sou
 
 The player controls a dot, square, or object on a bordered plane. As it moves forward, it leaves a trail behind, resembling a moving snake. In some games, the end of the trail is in a fixed position, so the snake continually gets longer as it moves. In another common scheme, the snake has a specific length, so there is a moving tail a fixed number of units away from the head. The player loses when the snake runs into the screen border, a trail or other obstacle, or itself.
 
+The concept to this game is simple:
+
+* The game takes place in an enclosed area or within a window size
+* The snake is made of segments that follow one another; each segment will effectively take the same path as the head (front of the snake)
+* The snake is always moving - the player simply changes the direction of movement. Left, right, up and down arrow.
+* Randomly positioned "food" appears on the map
+* When the snake touches the food, it consumes it. The length of the snakes body increases, and the player gains a point
+* If the snake touches the outer perimeter of the map, another part of its own body and an obstacle in the map, the game ends
+
 
 
 # Assets:
