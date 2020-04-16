@@ -7,7 +7,7 @@ Welcome to the Snake wiki!
 | Maxine Yang  | 101220281 |
 | Samantha Ezrana Philip  | 100087359  |
 
-
+# Suggestions for New features and Improvements
 ## Game Title
 **Snake**
 
@@ -17,31 +17,23 @@ Snake is a 2D game which consists of the following entities: A snake, obstacles 
 ## Game screens and flow
 
 
-## User Interface
-The art of creating and developing good video games entails on the user interface design, specifically the in-game interactive elements, which include visual and auditory changes.
+##  1. User Interface
+Improve the user interface to include more graphical objects instead of symbols.
 
-## Home Screen
-The Home screen displays three **buttons** to the players. The player may select '*Play*' to proceed into the game, '*Options*' to change the game settings and '*Quit*' to exit the game.
-
-
-## Play Screen
-The Play screen also shows three various interactive elements to the players, which allows them to make their selection of beatmap on the **table selection** or select the '*View Profile*' **button** to view their in-game profile via a **pop-up window**. The player may also view their local rankings and the leaderboard through the '*Rankings*' **button** and select '*Return*' to go back to the previous page.
+## 2. Home Screen (Start game, Quit game etc)
+Create a home screen to allow the user to start the game, select options and quit the game.
 
 
-## Rankings Screen
-The Rankings screen indicates three **buttons** with each button displays different tables to the players, such as the '*Local Rankings*' reveals each level rankings played by the player, the '*Leaderboard*' shows each level rankings played by various players in the world and the '*Return*' button to navigate the player to the previous page.
+## 3. Play Screen
+Create more interactive elements in the game (e.g. snake, apple, obstacles (rocks, bricks etc). Fix the problem of the snake exiting the console window and the scores display at the top right corner of the console window. 
 
-## Options Screen
-The Options screen also reveals five interactive elements to the players in order for them to make their customization on the settings. The player may select '*Manage Audio*' to modify various in-game audio settings via **sliders**, '*Manage Screen Size and Background*' to change the screen resolution of the game through **drop-down menu** and '*Manage Game Input Keys*' to alter the key bindings with **table selection** when they are in access of the game. 
+## 4. Options Screen
+Allow users to modify settings in the game (e.g. manage audio, manage screen size and background, etc).  Settings are showed through **pop-up window** with '*Confirm*' button to confirm the changes, '*Default*' button to revert the changes, '*Cancel*' button to cancel the changes and a '*Return*' **button** to allow the player to go back to the previous page.
 
+## 5. Visual and Auditory Changes
+Create a grid to make it easier for the player to see where the snake is positioned on the console window. Insert images of a snake, apple, and other various obstacles in the game. Make the background colour and the font on the display screen appear. Include background music to the game.
 
-Settings are showed through **pop-up window** with '*Confirm*' button to confirm the changes, '*Default*' button to revert the changes, '*Cancel*' button to cancel the changes and a '*Return*' **button** to allow the player to go back to the previous page.
-
-## Visual and Auditory Changes
-When a selection is made, the button will reveal a darker hue with a 'click' sound effect as an indication of a button being pressed. Background images of each level will be attached vividly to attract the attention of the players. Images and icons of each level will be assigned to convey the details of different game levels with interesting game font of various font colors and font sizes. Background music will also be added to further the understanding of the players towards each level.
-
-## Gameplay 
-
+## 6. Gameplay 
 The player controls a dot, square, or object on a bordered plane. As it moves forward, it leaves a trail behind, resembling a moving snake. In some games, the end of the trail is in a fixed position, so the snake continually gets longer as it moves. In another common scheme, the snake has a specific length, so there is a moving tail a fixed number of units away from the head. The player loses when the snake runs into the screen border, a trail or other obstacle, or itself.
 
 The concept to this game is simple:
