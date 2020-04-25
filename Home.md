@@ -7,33 +7,35 @@ Welcome to the Snake wiki!
 | Maxine Yang  | 101220281 |
 | Samantha Ezrana Philip  | 100087359  |
 
-# Suggestions for New features and Improvements
+
 ## Game Title
 **Snake**
 
 ## Overview of Gameplay
 Snake is a 2D game which consists of the following entities: A snake, obstacles and an apple. The purpose of the game is to collect apples by moving the snake on the game client using the arrow keys. The player must make sure that the snake does not collide with the obstacles in the game or else the player will lose the game.
 
+
+# Suggestions for New features and Improvements
 ## Game screens and flow
 
-
-##  1. User Interface
+## 1. User Interface
 Improve the user interface to include more graphical objects instead of symbols.
 
-## 2. Home Screen (Start game, Quit game etc)
-Create a home screen to allow the user to start the game, select options and quit the game.
+## 2. Play Screen
+* Modify the game obstacles such that they are generated randomly for each level of the game.
+* Fix the problem of the snake exiting the console window and the scores display at the top right corner of the console window.
+* Add levels to the game (around 4).
+* Add a timer for each level of the game to indicate level difficulty.
 
+## 3. Options Screen
+Allow users to modify settings in the game (e.g. manage audio, manage screen size and background, etc). 
 
-## 3. Play Screen
-Create more interactive elements in the game (e.g. snake, apple, obstacles (rocks, bricks etc). Fix the problem of the snake exiting the console window and the scores display at the top right corner of the console window. 
+## 4. Visual and Auditory Changes
+* Insert images of a snake, apple, and other various obstacles in the game. 
+* Make the background colour and the font on the display screen appear. 
+* Include background music to the game.
 
-## 4. Options Screen
-Allow users to modify settings in the game (e.g. manage audio, manage screen size and background, etc).  Settings are showed through **pop-up window** with '*Confirm*' button to confirm the changes, '*Default*' button to revert the changes, '*Cancel*' button to cancel the changes and a '*Return*' **button** to allow the player to go back to the previous page.
-
-## 5. Visual and Auditory Changes
-Create a grid to make it easier for the player to see where the snake is positioned on the console window. Insert images of a snake, apple, and other various obstacles in the game. Make the background colour and the font on the display screen appear. Include background music to the game.
-
-## 6. Gameplay 
+## 5. Gameplay 
 The player controls a dot, square, or object on a bordered plane. As it moves forward, it leaves a trail behind, resembling a moving snake. In some games, the end of the trail is in a fixed position, so the snake continually gets longer as it moves. In another common scheme, the snake has a specific length, so there is a moving tail a fixed number of units away from the head. The player loses when the snake runs into the screen border, a trail or other obstacle, or itself.
 
 The concept to this game is simple:
