@@ -14,7 +14,6 @@ Welcome to the Snake wiki!
 ## Overview of Gameplay
 Snake is a 2D game which consists of the following entities: A snake, obstacles and an apple. The purpose of the game is to collect apples by moving the snake on the game client using the arrow keys. The player must make sure that the snake does not collide with the obstacles in the game or else the player will lose the game.
 
-
 # Suggestions for New features and Improvements
 ## Game screens and flow
 
@@ -47,6 +46,42 @@ The concept to this game is simple:
 * When the snake touches the food, it consumes it. The length of the snakes body increases, and the player gains a point
 * If the snake touches the outer perimeter of the map, another part of its own body and an obstacle in the map, the game ends
 
+## List of changes to be made
+### INTERFACE
+1. main menu
+> play
+> options
+> quit
+
+2. options
+> difficulty - easy, normal, hard
+> mute sound
+
+3. game
+> back
+> quit
+
+### STILL NEED
+- game frame x
+- game sound x
+- eat sound effect x
+- set permanent window size
+- game timer
+- game obstacles
+
+### DIFFICULTY
+a. easy
+> set speed to 10
+
+b. normal
+> set speed to 20
+
+c. hard
+> set speed to 30
+
+### OBSTACLE
+> use circles as obstacles
+> random generate
 
 
 # Assets
